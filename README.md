@@ -15,6 +15,18 @@ This repository currently focuses on the **app interface**, so it is easy to dem
 
 ## Repository description
 A modern React + Vite MVP for **Fumezam**, a perfume recognition app inspired by Shazam.
+# Fumezam
+
+Shazam-like perfume recognition system.
+
+## Features
+- Live perfume scan simulation
+- Backend API integration
+- VOC fingerprint matching
+
+## Run
+npm install
+npm run dev
 
 ## Features
 - Clean startup landing screen
